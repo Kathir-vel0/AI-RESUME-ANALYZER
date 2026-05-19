@@ -1,0 +1,62 @@
+# =========================
+# Node / React / Vite
+# =========================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# =========================
+# Java / Spring Boot / Maven
+# =========================
+target/
+backend/target/
+*.class
+*.jar
+*.war
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+application-secret.properties
+application-local.properties
+backend/src/main/resources/application-secret.properties
+backend/src/main/resources/application-local.properties
+
+# =========================
+# Uploaded Files
+# =========================
+uploads/
+backend/uploads/
+*.pdf
+*.docx
+*.doc
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
